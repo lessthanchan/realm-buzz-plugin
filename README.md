@@ -16,10 +16,11 @@ Realm 노션 템플릿의 세계관으로 AI 게임 마스터(GM)와 이야기 �
 
 ### 1. 플러그인 넣기
 
-1. 이 저장소 오른쪽 위 **Code → Download ZIP** 으로 받아 압축을 풉니다. 풀린 폴더는 지우지 말고 둘 곳(예: 문서 폴더)에 옮겨 둡니다.
-2. Buzz에서 **Settings → Plugins → Manage plugins → Add** 를 엽니다.
-3. **Add from folder** 아래 **Browse** 를 눌러 방금 푼 폴더를 고릅니다.
-4. 권한 안내(노션 접속, 모바일 화면 서버 접속, 키체인에 노션 토큰 저장)를 확인하고 **Install plugin** 을 누릅니다.
+1. Buzz에서 **Settings → Plugins → Manage plugins → Add** 를 엽니다.
+2. **Add from Git** 의 **Git or GitHub repository** 칸에 `https://github.com/lessthanchan/realm-buzz-plugin` 을 붙여 넣고 **Find** 를 누릅니다.
+3. 목록에 나온 **Realm** 을 고르고, 권한 안내(노션 접속, 모바일 화면 서버 접속, 키체인에 노션 토큰 저장)를 확인한 뒤 **Install plugin** 을 누릅니다.
+
+이렇게 설치하면 새 버전이 나올 때 Buzz가 업데이트를 알려 줍니다.
 
 설치하면 왼쪽 메뉴에 **Realm** 이 생기고, 플러그인이 「Realm GM」 에이전트와 GM 전용 대화방을 스스로 만듭니다. 직접 만들거나 채팅할 필요는 없습니다.
 
