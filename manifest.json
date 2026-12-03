@@ -1,0 +1,13 @@
+{
+  "id": "cy.realm",
+  "name": "Realm",
+  "apiVersion": 1,
+  "description": "세계관 게임. 설치하면 GM 에이전트와 모바일 화면을 스스로 준비하고, 턴마다 Notion 씬 로그·등장인물·세계관 백과·연구소 로그에 기록합니다.",
+  "host": {
+    "networkOrigins": ["https://api.notion.com", "https://realm-live.csky-proto.workers.dev"],
+    "commands": [
+      { "id": "notion-token", "program": "security", "args": ["find-generic-password", "-s", "cy.realm", "-a", "notion-token", "-w"], "maxOutputBytes": 4096 },
+      { "id": "notion-token-set", "program": "security", "args": ["-i"], "maxInputBytes": 1024 }
+    ]
+  }
+}
